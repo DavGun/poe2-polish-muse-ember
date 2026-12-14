@@ -1,0 +1,14 @@
+[
+  {
+    "source": "[Poison] has 2% more [BuffEffect|Effect] on targets per Festering Wound they have. Targets can have up to 20 Festering Wounds, each of which lasts for 8 seconds by default.",
+    "contexts": [
+      "table=KeywordPopups; column=Definition"
+    ]
+  },
+  {
+    "source": "Only the map owner can start the battle",
+    "contexts": [
+      "table=ClientStrings2; column=Text"
+    ]
+  }
+]

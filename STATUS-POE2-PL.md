@@ -70,6 +70,17 @@ Cofnięcie patcha: Steam → PoE2 → Właściwości → Zainstalowane pliki →
 Aktualizacja gry przez Steam nadpisze patch — po aktualizacji ponowić: zamknięta gra →
 `node src/build.mjs --run --offline` (z `POE2_DIR`) → ApplyPolish → promować hashy.
 Uwaga ToS GGG: modyfikacja klienta na własne ryzyko (ostrzeżenie autora projektu).
+
+## Po aktualizacji gry (2026-12-15)
+Steam nadpisał indeks nowym angielskim buildem (patch zniknął z indeksu; osierocony plik patcha
+został na dysku). Świeży skan (`scan-missing.mjs`): braki 9 933 = dotychczasowe 9 931 + **2 nowe stringi**
+(zmieniono czas trwania Festering Wound 4 s → 8 s oraz dodano „Only the map owner can start the battle”).
+Oba przetłumaczone (`add-update-strings.mjs`, plik `translations-update-2026-12-15.json`),
+staging przebudowany offline na nowym buildzie (141 841 stringów, 166 897 pól),
+patch nałożony ponownie: **275/275, exit 0**; backup indeksu po aktualizacji:
+`backups\_.index.bin.after-update-2026-12-15-before-repatch` (142 742 827 B).
+Po każdej aktualizacji gry procedurę powtarzać: skan → klasyfikacja braków → dosupłpełnienie →
+build offline → backup indeksu → ApplyPolish → promować hashy.
 - Decyzja QA (partia 001): prawdziwy placeholder = `{N}`/`{N:format}` bez spacji; bloki `{12% increased …}`
   oraz gołe nawiasy ze spacjami/`{2}` (np. `[{2} In Storage]`) = tekst wyświetlany, wolno tłumaczyć wnętrze
   (zgodnie z precedensem pierwszej 500 i wpisami w słowniku). Gołe `[Key]`-token i klucz `[Key|…]` nadal ścisłe.
