@@ -110,6 +110,19 @@ Naprawa:
    (niekompletny schemat upstreamu) — żadna z nich nigdy nie była w applied-hashes, więc to
    chronicznie wewnętrzne tabele spoza stagingu, nie regresje.
 Przebudowa czysta: 248 tabel, 167 086 pól, 0 starych plików; patch nałożony ponownie 275/275.
+
+## Poprawki terminologiczne ze screena tooltipa (2026-12-17)
+Audyt słownika pod wzorce ze screena Permafrost Bolts (`audit-tooltip-issues.mjs`):
+- „Śruby” w kontekstach boltów → „bełty” (27 wpisów, odmiany zachowane);
+- „Magnitudo” → „Wielkość” w `[BuffMagnitude|…]` (120 wpisów);
+- „fragmentują” → „rozpadają się” (13 wpisów). Razem 158 zmian (`fix-tooltip-terms.mjs`,
+  backup `...bak-before-tooltip-fixes-2026-12-17`); weryfikacja: 0 pozostałych wystąpień wzorców.
+- Linie „Bolts shatter on impact, dealing Damage in a 2.7 metre cone” / „Fires 10 fragments per shot”
+  nie występują jako stringi w danych gry (snapshoty tabel i CSD przeszukane) — generuje je silnik
+  klienta; z poziomu danych nieusuwalne.
+- Do decyzji właściciela: termin buildup „Nagromadzenie” (128 wpisów) vs „Narastanie” — osobny pass.
+Podmiana po zakończeniu gry przez użytkownika: staging przyrostowy (13 plików: 7 tabel + 6 CSD),
+ApplyPolish 13/13 exit 0.
 - Decyzja QA (partia 001): prawdziwy placeholder = `{N}`/`{N:format}` bez spacji; bloki `{12% increased …}`
   oraz gołe nawiasy ze spacjami/`{2}` (np. `[{2} In Storage]`) = tekst wyświetlany, wolno tłumaczyć wnętrze
   (zgodnie z precedensem pierwszej 500 i wpisami w słowniku). Gołe `[Key]`-token i klucz `[Key|…]` nadal ścisłe.
