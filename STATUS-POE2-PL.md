@@ -93,6 +93,23 @@ z czego `Paused` dopisane ręcznie jako „Pauza”. Po scaleniu skan = 9 936 wy
 Staging na nowym buildzie: 141 870 stringów, 247 tabel + 27 CSD (165 746 pól).
 Patch nałożony ponownie: **275/275, exit 0**; backup indeksu sprzed repatcha:
 `backups\_.index.bin.after-update-2026-12-17-before-repatch`.
+
+## Awaria MapPins po repatchu 17.12 — naprawa schematu
+Gra wyrzucała `"'MapPins_Row': The format of a game data file cannot be read, is it out of date?"`.
+Przyczyna: aktualizacja gry zmieniła format tabeli MapPins (wiersz +32 B); budowniczy z powodu
+niezgodności długości wiersza ze schematem v7 po cichu pominął tę tabelę (247 zamiast 248),
+a zaległy plik stagingowy MapPins z 14.12 pozostał na dysku i został nałożony, który ApplyPolish nałożył na nowy build.
+Naprawa:
+1. Przywrócono angielski indeks z backupu (`after-update-2026-12-17-before-repatch`).
+2. Lokalna łatka schematu `patch-mappins-schema.mjs`: dopisane 8 placeholderowych kolumn i32
+   na końcu wpisu MapPins (PoE2) w `.cache/schema.min.json` (backup: `...bak-before-mappins-fix-2026-12-17`).
+   Patchowanie odtwarza się poprawnie: 1 366 zmienionych pól.
+3. `src/build.mjs` czyści cały `out/staging` przed PASS 2 — stary plik stagingowy nigdy więcej
+   nie może zostać po cichu nałożony po pominiętej tabeli.
+4. Audyt wszystkich tabel snapshotu (`audit-all-tables-patchable.mjs`): 48 tabel zwraca null
+   (niekompletny schemat upstreamu) — żadna z nich nigdy nie była w applied-hashes, więc to
+   chronicznie wewnętrzne tabele spoza stagingu, nie regresje.
+Przebudowa czysta: 248 tabel, 167 086 pól, 0 starych plików; patch nałożony ponownie 275/275.
 - Decyzja QA (partia 001): prawdziwy placeholder = `{N}`/`{N:format}` bez spacji; bloki `{12% increased …}`
   oraz gołe nawiasy ze spacjami/`{2}` (np. `[{2} In Storage]`) = tekst wyświetlany, wolno tłumaczyć wnętrze
   (zgodnie z precedensem pierwszej 500 i wpisami w słowniku). Gołe `[Key]`-token i klucz `[Key|…]` nadal ścisłe.
