@@ -1,0 +1,79 @@
+[
+  {
+    "source": "Cabaret",
+    "contexts": [
+      "table=WorldAreas; column=Name"
+    ],
+    "genericReason": "single-token-identifier"
+  },
+  {
+    "source": "Cloister",
+    "contexts": [
+      "table=WorldAreas; column=Name"
+    ],
+    "genericReason": "single-token-identifier"
+  },
+  {
+    "source": "Coffers",
+    "contexts": [
+      "table=ClientStrings2; column=Text"
+    ],
+    "genericReason": "single-token-identifier"
+  },
+  {
+    "source": "Domicile",
+    "contexts": [
+      "table=WorldAreas; column=Name"
+    ],
+    "genericReason": "single-token-identifier"
+  },
+  {
+    "source": "Ghetto",
+    "contexts": [
+      "table=WorldAreas; column=Name"
+    ],
+    "genericReason": "single-token-identifier"
+  },
+  {
+    "source": "Mausoleum",
+    "contexts": [
+      "table=WorldAreas; column=Name"
+    ],
+    "genericReason": "single-token-identifier"
+  },
+  {
+    "source": "Paused",
+    "contexts": [
+      "table=ClientStrings; column=Text"
+    ],
+    "genericReason": "single-token-identifier"
+  },
+  {
+    "source": "Plaza",
+    "contexts": [
+      "table=WorldAreas; column=Name"
+    ],
+    "genericReason": "single-token-identifier"
+  },
+  {
+    "source": "PoisonOnAmbushingHit",
+    "contexts": [
+      "table=ModType; column=Name"
+    ],
+    "genericReason": "single-token-identifier"
+  },
+  {
+    "source": "Septic",
+    "contexts": [
+      "table=WorldAreas; column=Name"
+    ],
+    "genericReason": "single-token-identifier"
+  },
+  {
+    "source": "Wharf",
+    "contexts": [
+      "table=WorldAreas; column=Name"
+    ],
+    "genericReason": "single-token-identifier"
+  }
+]

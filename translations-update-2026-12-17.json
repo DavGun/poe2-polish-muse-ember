@@ -1,0 +1,714 @@
+[
+  {
+    "index": 0,
+    "source": "[Ambushing] [Hit|Hits] inflict [Poison]",
+    "contexts": [
+      "file=Data/StatDescriptions/stat_descriptions.csd"
+    ],
+    "tier": 7,
+    "translation": "[Ambushing] [Hit|Trafienia] zadają [Poison]"
+  },
+  {
+    "index": 1,
+    "source": "[Hit|Hits] Ignore enemy [Fire] Resistance",
+    "contexts": [
+      "file=Data/StatDescriptions/stat_descriptions.csd"
+    ],
+    "tier": 7,
+    "translation": "[Hit|Trafienia] ignorują odporność wroga na [Fire]"
+  },
+  {
+    "index": 2,
+    "source": "[KillingBlow|Killing Blows] with Eviscerate grant additional [Strike|Strikes] for that use of the Skill based on their [Rarity].\r\n\r\n[Rarity|Normal] monsters grant 1 additional [Strike].\r\n[Rarity|Magic] monsters grant 2 additional [Strike|Strikes].\r\n[Rarity|Rare and Unique] monsters grant 3 additional [Strike|Strikes].",
+    "contexts": [
+      "table=KeywordPopups; column=Definition"
+    ],
+    "tier": 7,
+    "translation": "[KillingBlow|Śmiertelne ciosy] przy użyciu Eviscerate przyznają dodatkowe [Strike|Uderzenia] za to użycie Umiejętności, na podstawie ich [Rarity].\r\n\r\n[Rarity|Normalne] potwory przyznają 1 dodatkowe [Strike].\r\n[Rarity|Magiczne] potwory przyznają 2 dodatkowe [Strike|Uderzenia].\r\n[Rarity|Rzadkie i Unikatowe] potwory przyznają 3 dodatkowe [Strike|Uderzenia]."
+  },
+  {
+    "index": 3,
+    "source": "{0}% chance to gain 1 [Defiler] when you [Hit] a [MonsterRarity|Rare or Unique] target with a [BoneSkill|Bone Skill]",
+    "contexts": [
+      "file=Data/StatDescriptions/stat_descriptions.csd"
+    ],
+    "tier": 7,
+    "translation": "{0}% szansy na uzyskanie 1 [Defiler] po [Hit] celu [MonsterRarity|Rzadki lub Unikatowy] umiejętnością [BoneSkill|Kości]"
+  },
+  {
+    "index": 4,
+    "source": "{0}% increased [ElementalDamage|Elemental] Resistances",
+    "contexts": [
+      "file=Data/StatDescriptions/stat_descriptions.csd"
+    ],
+    "tier": 7,
+    "translation": "{0}% zwiększonych [ElementalDamage|Żywiołowych] odporności"
+  },
+  {
+    "index": 5,
+    "source": "{0}% increased [SkillSpeed|Skill Speed] while total [Affinity] at least 250",
+    "contexts": [
+      "file=Data/StatDescriptions/skill_stat_descriptions.csd"
+    ],
+    "tier": 7,
+    "translation": "{0}% zwiększonej [SkillSpeed|Szybkości umiejętności] przy łącznym [Affinity] wynoszącym co najmniej 250"
+  },
+  {
+    "index": 6,
+    "source": "{0}% increased Damage with [BoneSkill|Bone] Skills",
+    "contexts": [
+      "file=Data/StatDescriptions/stat_descriptions.csd"
+    ],
+    "tier": 7,
+    "translation": "{0}% zwiększonych Obrażeń z umiejętnościami [BoneSkill|Kości]"
+  },
+  {
+    "index": 7,
+    "source": "{0}% of [Armour] also applies to [ElementalDamage|Elemental Damage] for each of your [ElementalDamage|Elemental] [Resistances] which is below 50%",
+    "contexts": [
+      "file=Data/StatDescriptions/stat_descriptions.csd"
+    ],
+    "tier": 7,
+    "translation": "{0}% [Armour] ma też zastosowanie do [ElementalDamage|Obrażeń Żywiołowych] za każdą z twoich [ElementalDamage|Żywiołowych] [Resistances] poniżej 50%"
+  },
+  {
+    "index": 8,
+    "source": "{0}% reduced [SkillSpeed|Skill Speed] while total [Affinity] at least 250",
+    "contexts": [
+      "file=Data/StatDescriptions/skill_stat_descriptions.csd"
+    ],
+    "tier": 7,
+    "translation": "{0}% zmniejszonej [SkillSpeed|Szybkości umiejętności] przy łącznym [Affinity] wynoszącym co najmniej 250"
+  },
+  {
+    "index": 9,
+    "source": "<red>{Paused: Insufficient troops to run map}",
+    "contexts": [
+      "table=ClientStrings; column=Text"
+    ],
+    "tier": 7,
+    "translation": "<red>{Wstrzymano: Niewystarczająca liczba wojsk do uruchomienia mapy}"
+  },
+  {
+    "index": 10,
+    "source": "<red>{Paused: Invalid map}",
+    "contexts": [
+      "table=ClientStrings; column=Text"
+    ],
+    "tier": 7,
+    "translation": "<red>{Wstrzymano: Nieprawidłowa mapa}"
+  },
+  {
+    "index": 11,
+    "source": "<red>{Paused: Map unavailable}",
+    "contexts": [
+      "table=ClientStrings; column=Text"
+    ],
+    "tier": 7,
+    "translation": "<red>{Wstrzymano: Mapa niedostępna}"
+  },
+  {
+    "index": 12,
+    "source": "A foul plague spreads among noble bones.",
+    "contexts": [
+      "table=EndgameMaps; column=FlavourText"
+    ],
+    "tier": 7,
+    "translation": "Plugawa zaraza szerzy się wśród szlachetnych kości."
+  },
+  {
+    "index": 13,
+    "source": "Act V",
+    "contexts": [
+      "table=MusicCategories; column=Name"
+    ],
+    "tier": 7,
+    "translation": "Akt V"
+  },
+  {
+    "index": 14,
+    "source": "Act VI",
+    "contexts": [
+      "table=MusicCategories; column=Name"
+    ],
+    "tier": 7,
+    "translation": "Akt VI"
+  },
+  {
+    "index": 15,
+    "source": "Afflict a single enemy with a [Debuff] that deals [Chaos|Chaos] damage over time. If the enemy dies while affected by Contagion, it spreads itself, [Curse|Curses], and other [Chaos|Chaos] damage over time [Debuff|Debuffs] on the target to nearby enemies. Each [Poison] [AilmentSpread|Spread] this way is spread to one target in range, other spread [Debuff|Debuffs] are spread to all targets. Reanimating or detonating a corpse affected by Contagion will cause the [Minion] or explosion to spread Contagion on hit.",
+    "contexts": [
+      "table=ActiveSkills; column=Description"
+    ],
+    "tier": 7,
+    "translation": "Naraź jednego wroga na [Debuff], który zadaje obrażenia [Chaos|Chaosu] w czasie. Jeśli wróg umrze, będąc dotknięty Contagion, rozprzestrzenia on sam siebie, [Curse|Klątwy] i inne [Chaos|Chaosu] obrażenia w czasie [Debuff|Osłabienia] działające na cel, na pobliskich wrogów. Każde [Poison] [AilmentSpread|Rozprzestrzenione] w ten sposób rozprzestrzenia się na jeden cel w zasięgu, inne rozprzestrzenione [Debuff|Osłabienia] rozprzestrzeniają się na wszystkie cele. Ożywienie lub detonacja zwłok dotkniętych Contagion sprawi, że [Minion] lub eksplozja rozprzestrzeni Contagion przy trafieniu."
+  },
+  {
+    "index": 16,
+    "source": "All [ConquerorsSupplyChest|Supply Chests] Opened",
+    "contexts": [
+      "table=EndgameMapObjectives; column=CompletionText"
+    ],
+    "tier": 7,
+    "translation": "Wszystkie [ConquerorsSupplyChest|Skrzynki z zapasami] zostały otwarte"
+  },
+  {
+    "index": 17,
+    "source": "An audience long gone, yet the show must go on.",
+    "contexts": [
+      "table=EndgameMaps; column=FlavourText"
+    ],
+    "tier": 7,
+    "translation": "Publiczność dawno odeszła, lecz przedstawienie musi trwać."
+  },
+  {
+    "index": 18,
+    "source": "Build [Glory] by [Attack|Attacking] enemies. When you have maximum [Glory], you may [Channelling|Channel] to ride into battle on the Liberator's Chariot, causing significant [Stun] buildup and exploding when crashing into obstacles. Provides a [Banner] [Aura] while [Channelling] which is placed when the charge ends. The speed of this Skill is affected by movement speed instead of [Attack] speed.",
+    "contexts": [
+      "table=ActiveSkills; column=Description"
+    ],
+    "tier": 7,
+    "translation": "Zbieraj [Glory] poprzez [Attack|Atakowanie] wrogów. Gdy masz maksymalną [Glory], możesz [Channelling|Kanałować], aby ruszyć do bitwy na Rydwanie Wyzwoliciela, powodując znaczne gromadzenie [Stun] i eksplodując przy uderzeniu w przeszkody. Zapewnia [Banner] [Aura] podczas [Channelling], który jest stawiany po zakończeniu szarży. Szybkość tej Umiejętności zależy od szybkości ruchu zamiast szybkości [Attack]."
+  },
+  {
+    "index": 19,
+    "source": "Build [Glory] to ride into battle on the Liberator's Chariot, exploding when crashing into obstacles to cause significant, damage, [Stun] buildup and leave behind a [Banner].",
+    "contexts": [
+      "table=ActiveSkills; column=ShortDescription"
+    ],
+    "tier": 7,
+    "translation": "Zbieraj [Glory], aby ruszyć do bitwy na Rydwanie Wyzwoliciela, eksplodując przy uderzeniu w przeszkody, zadając znaczne obrażenia, powodując gromadzenie [Stun] i pozostawiając [Banner]."
+  },
+  {
+    "index": 20,
+    "source": "Coat your weapon in frost and hurl it at the target location, enveloping it in an icy Tempest. Non-[Return|Returning] [Projectile|Projectiles] that touch the Tempest are copied and [Trigger] a burst of ice at the end of their flight. [Slam|Slamming] the Tempest [Trigger|Triggers] bursts of ice under nearby enemies. Reusing this Skill recalls your weapon.",
+    "contexts": [
+      "table=ActiveSkills; column=Description"
+    ],
+    "tier": 7,
+    "translation": "Pokryj swoją broń szronem i rzuć ją w docelowe miejsce, otaczając je lodową Burzą. Nie[Return|powracające] [Projectile|pociski], które dotkną Burzy, są kopiowane i [Trigger] wyrzut lodu na końcu swojego lotu. [Slam|Uderzanie] Burzą [Trigger|Wyzwala] wyrzuty lodu pod pobliskimi wrogami. Ponowne użycie tej Umiejętności przywołuje twoją broń."
+  },
+  {
+    "index": 21,
+    "source": "Complete the Sanguar Sanctuary to proceed",
+    "contexts": [
+      "table=ClientStrings2; column=Text"
+    ],
+    "tier": 7,
+    "translation": "Ukończ Sanguar Sanctuary, aby kontynuować"
+  },
+  {
+    "index": 22,
+    "source": "Consumes your [Charges|Frenzy Charges] to teleport to enemies around you and [Strike] them. Killing blows [Dismember] enemies and prolong the Skill use, causing you to teleport and [Strike] even more times in a larger area.",
+    "contexts": [
+      "table=ActiveSkills; column=Description"
+    ],
+    "tier": 7,
+    "translation": "Zużywa twoje [Charges|Ładunki Szału], aby teleportować się do wrogów wokół ciebie i [Strike] ich. Śmiertelne ciosy [Dismember] wrogów i przedłużają użycie Umiejętności, sprawiając, że teleportujesz się i [Strike] jeszcze więcej razy na większym obszarze."
+  },
+  {
+    "index": 23,
+    "source": "Consumes your [Charges|Frenzy Charges] to teleport to enemies around you and [Strike] them. Killing blows [Dismember] enemies and prolong the Skill use.",
+    "contexts": [
+      "table=ActiveSkills; column=ShortDescription"
+    ],
+    "tier": 7,
+    "translation": "Zużywa twoje [Charges|Ładunki Szału], aby teleportować się do wrogów wokół ciebie i [Strike] ich. Śmiertelne ciosy [Dismember] wrogów i przedłużają użycie Umiejętności."
+  },
+  {
+    "index": 24,
+    "source": "Corruption carpets the once-loved promenade.",
+    "contexts": [
+      "table=EndgameMaps; column=FlavourText"
+    ],
+    "tier": 7,
+    "translation": "Korupcja pokrywa niegdyś ukochaną promenadę."
+  },
+  {
+    "index": 25,
+    "source": "Decadence built upon the backs of pious fools.",
+    "contexts": [
+      "table=EndgameMaps; column=FlavourText"
+    ],
+    "tier": 7,
+    "translation": "Dekadencja zbudowana na plecach pobożnych głupców."
+  },
+  {
+    "index": 26,
+    "source": "Doryani,  the Prodigium",
+    "contexts": [
+      "table=Music; column=Name"
+    ],
+    "tier": 7,
+    "translation": "Doryani,  the Prodigium"
+  },
+  {
+    "index": 27,
+    "source": "Dreary ruins born of imposed suffering.",
+    "contexts": [
+      "table=EndgameMaps; column=FlavourText"
+    ],
+    "tier": 7,
+    "translation": "Ponure ruiny zrodzone z narzuconego cierpienia."
+  },
+  {
+    "index": 28,
+    "source": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
+    "contexts": [
+      "file=Data/StatDescriptions/stat_descriptions.csd"
+    ],
+    "tier": 7,
+    "translation": "Co 4 sekundy odzyskuj 4 Życia za każde 0.5 odzyskiwania Życia na sekundę z Regeneracji"
+  },
+  {
+    "index": 29,
+    "source": "Eviscerate Additional Strikes",
+    "contexts": [
+      "table=KeywordPopups; column=Term"
+    ],
+    "tier": 7,
+    "translation": "Eviscerate Dodatkowe Uderzenia"
+  },
+  {
+    "index": 30,
+    "source": "Fire a skyward shot that whips up a fiery Vortex where it lands, dealing [Fire] damage over time and [Hinder|Hindering] enemies standing in it. Arrows, thrown [Spear|Spears] and [Crossbow] bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied [Projectile|Projectiles]. Vortices last for a duration, or until they have copied a number of [Projectile|Projectiles]. Copied [Projectile|Projectiles] can be copied by other Vortices. [Return|Returning] [Projectile|Projectiles] cannot be copied.",
+    "contexts": [
+      "table=ActiveSkills; column=Description"
+    ],
+    "tier": 7,
+    "translation": "Wystrzel strzał w niebo, który wzbija ognisty Wir tam, gdzie ląduje, zadając obrażenia [Fire] w czasie i [Hinder|Spowalniając] wrogów stojących w nim. Strzały, rzucane [Spear|Włócznie] i bełty [Crossbow] wystrzelone w Wir są wciągane do niego, sprawiając, że Wir wypluwa krąg skopiowanych [Projectile|Pocisków]. Wiry trwają przez pewien czas lub do skopiowania określonej liczby [Projectile|Pocisków]. Skopiowane [Projectile|Pociski] mogą być kopiowane przez inne Wiry. [Return|Powracające] [Projectile|Pociski] nie mogą być kopiowane."
+  },
+  {
+    "index": 31,
+    "source": "Fire a skyward shot that whips up a Tornado where it lands, dealing [Physical] damage over time and [Hinder|Hindering] enemies standing in it. Arrows, thrown [Spear|Spears] and [Crossbow] bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied [Projectile|Projectiles]. Copied [Projectile|Projectiles] cannot be copied again, even by further Tornados. [Return|Returning] [Projectile|Projectiles] cannot be copied.",
+    "contexts": [
+      "table=ActiveSkills; column=Description"
+    ],
+    "tier": 7,
+    "translation": "Wystrzel strzał w niebo, który wzbija Tornado tam, gdzie ląduje, zadając obrażenia [Physical] w czasie i [Hinder|Spowalniając] wrogów stojących w nim. Strzały, rzucane [Spear|Włócznie] i bełty [Crossbow] wystrzelone w Tornado są wciągane do niego, sprawiając, że Tornado wypluwa krąg skopiowanych [Projectile|Pocisków]. Skopiowane [Projectile|Pociski] nie mogą być kopiowane ponownie, nawet przez kolejne Tornados. [Return|Powracające] [Projectile|Pociski] nie mogą być kopiowane."
+  },
+  {
+    "index": 32,
+    "source": "Garden Colonnade Straight",
+    "contexts": [
+      "table=MtxTypes; column=Name"
+    ],
+    "tier": 7,
+    "translation": "Prosty odcinek ogrodowej kolumnady"
+  },
+  {
+    "index": 33,
+    "source": "Garden Hedge Straight",
+    "contexts": [
+      "table=MtxTypes; column=Name"
+    ],
+    "tier": 7,
+    "translation": "Prosty odcinek ogrodowego żywopłotu"
+  },
+  {
+    "index": 34,
+    "source": "Greetings, Dreamer. We have gone to great effort to see you reborn. <continue>Ailith speaks highly of you.",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ],
+    "tier": 7,
+    "translation": "Witaj, Śniący. Włożyliśmy wielki wysiłek, aby zobaczyć twoje odrodzenie. <continue>Ailith mówi o tobie w samych superlatywach."
+  },
+  {
+    "index": 35,
+    "source": "Heh. It's remarkable that we're still alive, you know... <continue>Ah, we're just strong buggers, eh? And now, at least we've some hope of rebuilding. ",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ],
+    "tier": 7,
+    "translation": "Heh. To zadziwiające, że wciąż żyjemy, wiesz... <continue>Ah, jesteśmy po prostu twardzielami, co? A teraz przynajmniej mamy trochę nadziei na odbudowę. "
+  },
+  {
+    "index": 36,
+    "source": "Hmm. I've an idea. I know I've got something around here that'd fit that nicely...",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ],
+    "tier": 7,
+    "translation": "Hmm. Mam pomysł. Wiem, że mam tu gdzieś coś, co by do tego ładnie pasowało..."
+  },
+  {
+    "index": 37,
+    "source": "How can you know someone truly is a Ngakuramakoi?",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ],
+    "tier": 7,
+    "translation": "Skąd masz wiedzieć, że ktoś naprawdę jest Ngakuramakoi?"
+  },
+  {
+    "index": 38,
+    "source": "Huh... hadn't considered that.",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ],
+    "tier": 7,
+    "translation": "Huh... nie pomyślałem o tym."
+  },
+  {
+    "index": 39,
+    "source": "I am out of Soldiers, my Lord!",
+    "contexts": [
+      "table=ClientStrings; column=Text"
+    ],
+    "tier": 7,
+    "translation": "Skończyli mi się Żołnierze, mój panie!"
+  },
+  {
+    "index": 40,
+    "source": "I hope you didn't need to speak with <i>{him.} He's dead.",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ],
+    "tier": 7,
+    "translation": "Mam nadzieję, że nie musiałeś z <i>{nim.} rozmawiać. Nie żyje."
+  },
+  {
+    "index": 41,
+    "source": "I'm glad they have a reason to carry on, if nothing else. <continue>If not for their quest, who knows how much harder Dannig might have taken the loss of Kingsmarch?",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ],
+    "tier": 7,
+    "translation": "Cieszę się, że jeśli nic innego, mają powód, by działać dalej. <continue>Gdyby nie ich wyprawa, kto wie, jak ciężko Dannig przeżyłby utratę Kingsmarch?"
+  },
+  {
+    "index": 42,
+    "source": "Ice Bite duration from [Rarity|Unique] target@{0}s",
+    "contexts": [
+      "file=Data/StatDescriptions/skill_stat_descriptions.csd"
+    ],
+    "tier": 7,
+    "translation": "Czas trwania Ice Bite od celu [Rarity|Unikatowy]@{0}s"
+  },
+  {
+    "index": 43,
+    "source": "Open all [ConquerorsSupplyChest|Supply Chests]",
+    "contexts": [
+      "table=EndgameMapObjectives; column=ObjectiveText"
+    ],
+    "tier": 7,
+    "translation": "Otwórz wszystkie [ConquerorsSupplyChest|Skrzynki z zapasami]"
+  },
+  {
+    "index": 44,
+    "source": "Perhaps it would be easier to show you than tell you.",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ],
+    "tier": 7,
+    "translation": "Może łatwiej będzie ci to pokazać, niż opowiedzieć."
+  },
+  {
+    "index": 45,
+    "source": "Prepare yourself to bait an attack and take advantage. The next time a nearby enemy would [Hit] you, [EngulfedInDarkness|Engulf] them and all nearby enemies in Darkness, and teleport behind them in [Stealth], leaving a [Shade] in your position to take the [Hit] instead and retaliate. Avoiding damage in this way causes you to accumulate [HeavyStunPlayer|Heavy Stun] buildup, and none of this Skill's other effects will occur if the [Hit] [HeavyStunPlayer|Heavy Stuns] you.",
+    "contexts": [
+      "table=ActiveSkills; column=Description"
+    ],
+    "tier": 7,
+    "translation": "Przygotuj się, by sprowokować atak i skorzystać z okazji. Następnym razem, gdy pobliski wróg miałby cię [Hit], [EngulfedInDarkness|Pogrąż] jego i wszystkich pobliskich wrogów w Ciemności i teleportuj się za ich plecy w [Stealth], pozostawiając [Shade] w twoim miejscu, by zamiast ciebie przyjął [Hit] i odwetu. Unikanie obrażeń w ten sposób powoduje, że gromadzisz narastanie [HeavyStunPlayer|Ciężkiego Ogłuszenia], a żaden inny efekt tej Umiejętności nie wystąpi, jeśli [Hit] cię [HeavyStunPlayer|Ciężko Ogłuszy]."
+  },
+  {
+    "index": 46,
+    "source": "Protecting Castle",
+    "contexts": [
+      "table=ClientStrings; column=Text"
+    ],
+    "tier": 7,
+    "translation": "Ochrona Zamku"
+  },
+  {
+    "index": 47,
+    "source": "Raise your [Crossbow] to [Block] all incoming [Block|Blockable] hits. While your [Crossbow] is raised [Block|Blocked] [Hit|Hits] build up [HeavyStunPlayer|Heavy Stun] on you. Releasing shortly after you [Block] a [Hit] creates a kinetic blast, dealing [Physical] damage to enemies in front of you. Deals more damage based on your [HeavyStunPlayer|Heavy Stun Buildup].",
+    "contexts": [
+      "table=ActiveSkills; column=Description"
+    ],
+    "tier": 7,
+    "translation": "Unieś [Crossbow], by [Block] wszystkie nadchodzące [Block|blokowalne] trafienia. Gdy twój [Crossbow] jest uniesiony, [Block|zablokowane] [Hit|Trafienia] powodują narastanie [HeavyStunPlayer|Ciężkiego Ogłuszenia] u ciebie. Zwolnienie wkrótce po tym, jak [Block] [Hit], tworzy wybuch kinetyczny, zadający [Physical] obrażenia wrogom przed tobą. Zadaje więcej obrażeń w zależności od twojego [HeavyStunPlayer|narastania Ciężkiego Ogłuszenia]."
+  },
+  {
+    "index": 48,
+    "source": "Raise your [Crossbow] to [Block] incoming [Hit|Hits] from the front. Fires a kinetic blast if lowered after [Block|Blocking] a [Hit].",
+    "contexts": [
+      "table=ActiveSkills; column=ShortDescription"
+    ],
+    "tier": 7,
+    "translation": "Unieś [Crossbow], by [Block] nadchodzące [Hit|Trafienia] z przodu. Wystrzeliwuje wybuch kinetyczny, jeśli zostanie opuszczony po [Block|Zablokowaniu] [Hit]."
+  },
+  {
+    "index": 49,
+    "source": "Return to Entrance",
+    "contexts": [
+      "table=ClientStrings2; column=Text"
+    ],
+    "tier": 7,
+    "translation": "Wróć do wejścia"
+  },
+  {
+    "index": 50,
+    "source": "Running Map",
+    "contexts": [
+      "table=ClientStrings; column=Text"
+    ],
+    "tier": 7,
+    "translation": "Uruchomiona Mapa"
+  },
+  {
+    "index": 51,
+    "source": "Shadow oozes from the cracks of gilded glory.",
+    "contexts": [
+      "table=EndgameMaps; column=FlavourText"
+    ],
+    "tier": 7,
+    "translation": "Cień sączy się z pęknięć pozłacanej chwały."
+  },
+  {
+    "index": 52,
+    "source": "She was undead.",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ],
+    "tier": 7,
+    "translation": "Była nieumarłą."
+  },
+  {
+    "index": 53,
+    "source": "Siege Weapon",
+    "contexts": [
+      "table=ClientStrings; column=Text"
+    ],
+    "tier": 7,
+    "translation": "Machina oblężnicza"
+  },
+  {
+    "index": 54,
+    "source": "Skies as black as the wrathful water below.",
+    "contexts": [
+      "table=EndgameMaps; column=FlavourText"
+    ],
+    "tier": 7,
+    "translation": "Niebo czarne jak rozgniewana woda poniżej."
+  },
+  {
+    "index": 55,
+    "source": "So it's as simple as walking through those trees, and suddenly I'm in the Wildwood?",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ],
+    "tier": 7,
+    "translation": "Czyli wystarczy przejść przez te drzewa i nagle jestem w Wildwood?"
+  },
+  {
+    "index": 56,
+    "source": "Some [Sword] Skills can be held down to enter a [Channelling|Channelled] Ready Stance after the Skill ends. Many [Sword] Skills have more powerful effects if used while in Ready Stance. Skills may also be able to place you in Blood or Sand Stance, from which specific Skills gain additional benefits. These stances otherwise function identically to, and count as, Ready Stance. \r\n\r\nA Skill which could benefit from Blood or Sand Stance will only benefit from a single stance unless [DualWield|Dual Wielding]. If multiple stances could be chosen when not [DualWield|Dual Wielding], [WeaponSets|Weapon Set] 1 will prioritise Blood, and [WeaponSets|Weapon Set] 2 will prioritise Sand.\r\n\r\nUsing a Skill normally breaks you out of Ready Stance, but [Warcry|Warcries] and [Mark|Marks] maintain Ready Stance when used.\r\n\r\nReady Stance can be [Channelling|Channelled] indefinitely, but you move more slowly while doing so.",
+    "contexts": [
+      "table=KeywordPopups; column=Definition"
+    ],
+    "tier": 7,
+    "translation": "Niektóre umiejętności [Sword] można przytrzymać, by po zakończeniu umiejętności wejść w [Channelling|Kanałowaną] Postawę Gotowości. Wiele umiejętności [Sword] ma potężniejsze efekty, gdy użyje się ich w Postawie Gotowości. Umiejętności mogą też umieścić cię w Postawie Krwi lub Piasku, z których określone umiejętności zyskują dodatkowe korzyści. Poza tym postawy te działają identycznie jak Postawa Gotowości i się za nią liczą. \r\n\r\nUmiejętność, która mogłaby skorzystać z Postawy Krwi lub Piasku, skorzysta tylko z jednej postawy, o ile nie [DualWield|Walczysz dwiema broniami]. Jeśli przy braku [DualWield|Walki dwiema broniami] można wybrać wiele postaw, [WeaponSets|Zestaw Broni] 1 będzie priorytetyzował Krew, a [WeaponSets|Zestaw Broni] 2 będzie priorytetyzował Piasek.\r\n\r\nUżycie umiejętności zwykle wyrywa cię z Postawy Gotowości, ale [Warcry|Okrzyki bojowe] i [Mark|Znamiona] utrzymują Postawę Gotowości podczas użycia.\r\n\r\nPostawę Gotowości można [Channelling|Kanałować] w nieskończoność, ale podczas tego poruszasz się wolniej."
+  },
+  {
+    "index": 57,
+    "source": "Sprawling infrastructure of waste and water.",
+    "contexts": [
+      "table=EndgameMaps; column=FlavourText"
+    ],
+    "tier": 7,
+    "translation": "Rozległa infrastruktura odpadów i wody."
+  },
+  {
+    "index": 58,
+    "source": "Supplies are used to run Missions and upgrade The Last Bastion.",
+    "contexts": [
+      "table=KeywordPopups; column=Definition"
+    ],
+    "tier": 7,
+    "translation": "Zapasy służą do prowadzenia Misji i ulepszania The Last Bastion."
+  },
+  {
+    "index": 59,
+    "source": "Supply Chest",
+    "contexts": [
+      "table=KeywordPopups; column=Term"
+    ],
+    "tier": 7,
+    "translation": "Skrzynka z zapasami"
+  },
+  {
+    "index": 60,
+    "source": "Supply Chests grant you [ConquerorsSupplies|Supplies].",
+    "contexts": [
+      "table=KeywordPopups; column=Definition"
+    ],
+    "tier": 7,
+    "translation": "Skrzynki z zapasami dają ci [ConquerorsSupplies|Zapasy]."
+  },
+  {
+    "index": 61,
+    "source": "Supports any Skill that [Hit|Hits], causing it to [ManaLeech|Leech Mana] based on [ElementalDamage|Elemental] damage instead of [Physical] damage.",
+    "contexts": [
+      "table=GemEffects; column=SupportText"
+    ],
+    "tier": 7,
+    "translation": "Wspiera każdą Umiejętność, która [Hit|Trafia], sprawiając, że [ManaLeech|Wysysa Manę] na podstawie obrażeń [ElementalDamage|Żywiołowych] zamiast obrażeń [Physical]."
+  },
+  {
+    "index": 62,
+    "source": "Supports any Skill that [Hit|Hits], causing it to deal more [ElementalDamage|Elemental damage] but be unable to inflict [ElementalAilments|Elemental Ailments].",
+    "contexts": [
+      "table=GemEffects; column=SupportText"
+    ],
+    "tier": 7,
+    "translation": "Wspiera każdą Umiejętność, która [Hit|Trafia], sprawiając, że zadaje większe obrażenia [ElementalDamage|Żywiołowe], ale nie może zadawać [ElementalAilments|Dolegliwości Żywiołowych]."
+  },
+  {
+    "index": 63,
+    "source": "The Cyclops of Trarthus became the star\r\nof the Oriath Arena, but he was merely\r\nbiding his time, waiting for his chance...",
+    "contexts": [
+      "table=FlavourText; column=Text"
+    ],
+    "tier": 7,
+    "translation": "Cyklop z Trarthus stał się gwiazdą\r\nareny Oriath, ale w istocie tylko\r\nprzeczekiwał, czekając na swoją szansę..."
+  },
+  {
+    "index": 64,
+    "source": "They don't talk very much about their homeland, and well... I'm definitely <i>{not} allowed to sail there.",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ],
+    "tier": 7,
+    "translation": "Niewiele mówią o swojej ojczyźnie, no i... zdecydowanie <i>{nie} wolno mi tam żeglować."
+  },
+  {
+    "index": 65,
+    "source": "They march to their death, urged ever onward.",
+    "contexts": [
+      "table=EndgameMaps; column=FlavourText"
+    ],
+    "tier": 7,
+    "translation": "Maszerują ku swej śmierci, nieustannie przynaglani naprzód."
+  },
+  {
+    "index": 66,
+    "source": "This Gem has added Support Gem Sockets. Reshaping it will reduce its Socket count to 2.",
+    "contexts": [
+      "table=ClientStrings; column=Text"
+    ],
+    "tier": 7,
+    "translation": "Ten Kamień ma dodatkowe Gniazda Kamieni Wspomagających. Jego przekształcenie zmniejszy liczbę Gniazd do 2."
+  },
+  {
+    "index": 67,
+    "source": "Travelling to Castle",
+    "contexts": [
+      "table=ClientStrings; column=Text"
+    ],
+    "tier": 7,
+    "translation": "Podróż do Zamku"
+  },
+  {
+    "index": 68,
+    "source": "Travelling to Map",
+    "contexts": [
+      "table=ClientStrings; column=Text"
+    ],
+    "tier": 7,
+    "translation": "Podróż do Mapy"
+  },
+  {
+    "index": 69,
+    "source": "What would you rather discuss? The weather? <continue>Me, I think freeing some kind of trickster god from their eternal prison <i>{at least} warrants a chat.",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ],
+    "tier": 7,
+    "translation": "O czym wolisz porozmawiać? O pogodzie? <continue>Ja myślę, że uwolnienie jakiegoś boga-oszusta z jego wiecznego więzienia <i>{przynajmniej} zasługuje na rozmowę."
+  },
+  {
+    "index": 70,
+    "source": "While active, [Fire|Fire] [Spell|Spells] you or your [Meta] [Minion|Minions] use will also manifest a Spirit of Solerai for a short time. These invulnerable Spirits seek out enemies and cast your Spiritfire Spell.",
+    "contexts": [
+      "table=ActiveSkills; column=Description"
+    ],
+    "tier": 7,
+    "translation": "Gdy aktywne, [Fire|Ogniste] [Spell|Zaklęcia] używane przez ciebie lub twoich [Meta] [Minion|Minionów] będą też manifestować Ducha Solerai na krótki czas. Te niezniszczalne Duchy szukają wrogów i rzucają twoje Zaklęcie Spiritfire."
+  },
+  {
+    "index": 71,
+    "source": "While active, [Fire|Fire] [Spell|Spells] you or your [Meta] [Minion|Minions] use will also summon Raging Spirits, which are short-lived flaming skulls that rush at nearby enemies and rapidly [Attack|Attack] them, ignoring commands. Enemies will not directly engage these [Minion|Minions], and can pass through them.",
+    "contexts": [
+      "table=ActiveSkills; column=Description"
+    ],
+    "tier": 7,
+    "translation": "Gdy aktywne, [Fire|Ogniste] [Spell|Zaklęcia] używane przez ciebie lub twoich [Meta] [Minion|Minionów] będą też przyzywać Raging Spirits — krótkotrwałe płonące czaszki, które szarżują na pobliskich wrogów i szybko ich [Attack|Atakują], ignorując polecenia. Wrogowie nie angażują się bezpośrednio w te [Minion|Miniony] i mogą przez nie przechodzić."
+  },
+  {
+    "index": 72,
+    "source": "While active, manifest a Spirit of Ngamahu when you or your [Meta] [Minion|Minions] [Hit] enemies with [AncestralBoost|Ancestrally Boosted] [Fire] [Spell|Spells]. Spirits of Ngamahu seek out enemies and cast your Ancestral Flame spell.",
+    "contexts": [
+      "table=ActiveSkills; column=Description"
+    ],
+    "tier": 7,
+    "translation": "Gdy aktywne, manifestuj Ducha Ngamahu, gdy ty lub twoi [Meta] [Minion|Minionowie] [Hit] wrogów [AncestralBoost|Wzmocnionymi przez Przodków] [Fire] [Spell|Zaklęciami]. Duchy Ngamahu szukają wrogów i rzucają twoje zaklęcie Ancestral Flame."
+  },
+  {
+    "index": 73,
+    "source": "Whisper a malediction that condemns all who hear it to a shared fate. [Chaos] damage dealt to one linked target causes every other linked targets to [LifeLoss|Lose Life] equal to a portion the [Chaos] damage dealt. Also [Empowered|Empowers] subsequent [Attack|Attacks] you use or [Trigger] to deal extra [Chaos] damage. Does not break [Stealth].",
+    "contexts": [
+      "table=ActiveSkills; column=Description"
+    ],
+    "tier": 7,
+    "translation": "Wyszeptaj przekleństwo, które skazuje wszystkich, którzy je usłyszą, na wspólny los. Obrażenia [Chaos] zadane jednemu połączonemu celowi sprawiają, że każdy inny połączony cel [LifeLoss|Traci Życie] równe części obrażeń [Chaos] zadanych pierwszemu celowi. Ponadto [Empowered|Wzmacnia] twoje kolejne [Attack|Ataki] lub [Trigger], by zadawały dodatkowe obrażenia [Chaos]. Nie przerywa [Stealth]."
+  },
+  {
+    "index": 74,
+    "source": "You and Farrow have done yourselves proud. <continue>You did as you set out to do, and reforged the Triskelion Flame.",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ],
+    "tier": 7,
+    "translation": "Ty i Farrow spisaliście się na medal. <continue>Zrobiliście to, co zamierzaliście, i przekuliście na nowo Triskelion Flame."
+  },
+  {
+    "index": 75,
+    "source": "You are taking [Fire] damage over time while standing in the Beam.",
+    "contexts": [
+      "table=BuffDefinitions; column=Description"
+    ],
+    "tier": 7,
+    "translation": "Otrzymujesz obrażenia od [Fire] z czasem, gdy stoisz w Wiązce."
+  },
+  {
+    "index": 76,
+    "source": "You must capture the siege weapon in the Bandit Caravan to start this battle",
+    "contexts": [
+      "table=ClientStrings; column=Text"
+    ],
+    "tier": 7,
+    "translation": "Musisz przejąć machinę oblężniczą w Karawanie Bandytów, by rozpocząć tę bitwę"
+  },
+  {
+    "index": 77,
+    "source": "You sought revenge on your degenerate sire, but even that was taken from you. And every day, you become more like <i>{him...}",
+    "contexts": [
+      "table=NPCTextAudio; column=Text"
+    ],
+    "tier": 7,
+    "translation": "Pragnąłeś zemsty na swym zdegenerowanym ojcu, ale nawet to ci odebrano. A każdego dnia stajesz się bardziej podobny do <i>{niego...}"
+  },
+  {
+    "index": 78,
+    "source": "Paused",
+    "translation": "Pauza",
+    "contexts": [
+      "table=ClientStrings; column=Text"
+    ],
+    "tier": 7,
+    "note": "manual-supervisor-add"
+  }
+]

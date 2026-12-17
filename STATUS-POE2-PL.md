@@ -81,6 +81,18 @@ patch nałożony ponownie: **275/275, exit 0**; backup indeksu po aktualizacji:
 `backups\_.index.bin.after-update-2026-12-15-before-repatch` (142 742 827 B).
 Po każdej aktualizacji gry procedurę powtarzać: skan → klasyfikacja braków → dosupłpełnienie →
 build offline → backup indeksu → ApplyPolish → promować hashy.
+
+## Po aktualizacji gry (2026-12-17)
+Steam ponownie nadpisał indeks angielskim buildem (142 300 195 B z 17.12 02:56).
+Świeży skan: 10 014 braków = dotychczasowe 9 931 + 89 nowych − 8 usuniętych przez aktualizację.
+Nowych: 78 prawdziwych tekstów (nowe skille Conquerors/endgame, dialogi, flavor texty map,
+statystyki CSD) przetłumaczonych w 2 partiach po 39 przez Muse (`update-2026-12-17-batch-a/b`),
+11 jednowskazowych nazw własnych (mapy: Cabaret, Mausoleum, …) celowo po angielsku,
+z czego `Paused` dopisane ręcznie jako „Pauza”. Po scaleniu skan = 9 936 wyłącznie intencjonalnych
+(9 925 z poprzedniego zestawu + 10 nowych nazw + 1 tytuł utworu muzyki jako nazwa własna).
+Staging na nowym buildzie: 141 870 stringów, 247 tabel + 27 CSD (165 746 pól).
+Patch nałożony ponownie: **275/275, exit 0**; backup indeksu sprzed repatcha:
+`backups\_.index.bin.after-update-2026-12-17-before-repatch`.
 - Decyzja QA (partia 001): prawdziwy placeholder = `{N}`/`{N:format}` bez spacji; bloki `{12% increased …}`
   oraz gołe nawiasy ze spacjami/`{2}` (np. `[{2} In Storage]`) = tekst wyświetlany, wolno tłumaczyć wnętrze
   (zgodnie z precedensem pierwszej 500 i wpisami w słowniku). Gołe `[Key]`-token i klucz `[Key|…]` nadal ścisłe.

@@ -1,0 +1,470 @@
+[
+  {
+    "source": "[Ambushing] [Hit|Hits] inflict [Poison]",
+    "contexts": [
+      "file=Data/StatDescriptions/stat_descriptions.csd"
+    ]
+  },
+  {
+    "source": "[Hit|Hits] Ignore enemy [Fire] Resistance",
+    "contexts": [
+      "file=Data/StatDescriptions/stat_descriptions.csd"
+    ]
+  },
+  {
+    "source": "[KillingBlow|Killing Blows] with Eviscerate grant additional [Strike|Strikes] for that use of the Skill based on their [Rarity].\r\n\r\n[Rarity|Normal] monsters grant 1 additional [Strike].\r\n[Rarity|Magic] monsters grant 2 additional [Strike|Strikes].\r\n[Rarity|Rare and Unique] monsters grant 3 additional [Strike|Strikes].",
+    "contexts": [
+      "table=KeywordPopups; column=Definition"
+    ]
+  },
+  {
+    "source": "{0}% chance to gain 1 [Defiler] when you [Hit] a [MonsterRarity|Rare or Unique] target with a [BoneSkill|Bone Skill]",
+    "contexts": [
+      "file=Data/StatDescriptions/stat_descriptions.csd"
+    ]
+  },
+  {
+    "source": "{0}% increased [ElementalDamage|Elemental] Resistances",
+    "contexts": [
+      "file=Data/StatDescriptions/stat_descriptions.csd"
+    ]
+  },
+  {
+    "source": "{0}% increased [SkillSpeed|Skill Speed] while total [Affinity] at least 250",
+    "contexts": [
+      "file=Data/StatDescriptions/skill_stat_descriptions.csd"
+    ]
+  },
+  {
+    "source": "{0}% increased Damage with [BoneSkill|Bone] Skills",
+    "contexts": [
+      "file=Data/StatDescriptions/stat_descriptions.csd"
+    ]
+  },
+  {
+    "source": "{0}% of [Armour] also applies to [ElementalDamage|Elemental Damage] for each of your [ElementalDamage|Elemental] [Resistances] which is below 50%",
+    "contexts": [
+      "file=Data/StatDescriptions/stat_descriptions.csd"
+    ]
+  },
+  {
+    "source": "{0}% reduced [SkillSpeed|Skill Speed] while total [Affinity] at least 250",
+    "contexts": [
+      "file=Data/StatDescriptions/skill_stat_descriptions.csd"
+    ]
+  },
+  {
+    "source": "<red>{Paused: Insufficient troops to run map}",
+    "contexts": [
+      "table=ClientStrings; column=Text"
+    ]
+  },
+  {
+    "source": "<red>{Paused: Invalid map}",
+    "contexts": [
+      "table=ClientStrings; column=Text"
+    ]
+  },
+  {
+    "source": "<red>{Paused: Map unavailable}",
+    "contexts": [
+      "table=ClientStrings; column=Text"
+    ]
+  },
+  {
+    "source": "A foul plague spreads among noble bones.",
+    "contexts": [
+      "table=EndgameMaps; column=FlavourText"
+    ]
+  },
+  {
+    "source": "Act V",
+    "contexts": [
+      "table=MusicCategories; column=Name"
+    ]
+  },
+  {
+    "source": "Act VI",
+    "contexts": [
+      "table=MusicCategories; column=Name"
+    ]
+  },
+  {
+    "source": "Afflict a single enemy with a [Debuff] that deals [Chaos|Chaos] damage over time. If the enemy dies while affected by Contagion, it spreads itself, [Curse|Curses], and other [Chaos|Chaos] damage over time [Debuff|Debuffs] on the target to nearby enemies. Each [Poison] [AilmentSpread|Spread] this way is spread to one target in range, other spread [Debuff|Debuffs] are spread to all targets. Reanimating or detonating a corpse affected by Contagion will cause the [Minion] or explosion to spread Contagion on hit.",
+    "contexts": [
+      "table=ActiveSkills; column=Description"
+    ]
+  },
+  {
+    "source": "All [ConquerorsSupplyChest|Supply Chests] Opened",
+    "contexts": [
+      "table=EndgameMapObjectives; column=CompletionText"
+    ]
+  },
+  {
+    "source": "An audience long gone, yet the show must go on.",
+    "contexts": [
+      "table=EndgameMaps; column=FlavourText"
+    ]
+  },
+  {
+    "source": "Build [Glory] by [Attack|Attacking] enemies. When you have maximum [Glory], you may [Channelling|Channel] to ride into battle on the Liberator's Chariot, causing significant [Stun] buildup and exploding when crashing into obstacles. Provides a [Banner] [Aura] while [Channelling] which is placed when the charge ends. The speed of this Skill is affected by movement speed instead of [Attack] speed.",
+    "contexts": [
+      "table=ActiveSkills; column=Description"
+    ]
+  },
+  {
+    "source": "Build [Glory] to ride into battle on the Liberator's Chariot, exploding when crashing into obstacles to cause significant, damage, [Stun] buildup and leave behind a [Banner].",
+    "contexts": [
+      "table=ActiveSkills; column=ShortDescription"
+    ]
+  },
+  {
+    "source": "Coat your weapon in frost and hurl it at the target location, enveloping it in an icy Tempest. Non-[Return|Returning] [Projectile|Projectiles] that touch the Tempest are copied and [Trigger] a burst of ice at the end of their flight. [Slam|Slamming] the Tempest [Trigger|Triggers] bursts of ice under nearby enemies. Reusing this Skill recalls your weapon.",
+    "contexts": [
+      "table=ActiveSkills; column=Description"
+    ]
+  },
+  {
+    "source": "Complete the Sanguar Sanctuary to proceed",
+    "contexts": [
+      "table=ClientStrings2; column=Text"
+    ]
+  },
+  {
+    "source": "Consumes your [Charges|Frenzy Charges] to teleport to enemies around you and [Strike] them. Killing blows [Dismember] enemies and prolong the Skill use, causing you to teleport and [Strike] even more times in a larger area.",
+    "contexts": [
+      "table=ActiveSkills; column=Description"
+    ]
+  },
+  {
+    "source": "Consumes your [Charges|Frenzy Charges] to teleport to enemies around you and [Strike] them. Killing blows [Dismember] enemies and prolong the Skill use.",
+    "contexts": [
+      "table=ActiveSkills; column=ShortDescription"
+    ]
+  },
+  {
+    "source": "Corruption carpets the once-loved promenade.",
+    "contexts": [
+      "table=EndgameMaps; column=FlavourText"
+    ]
+  },
+  {
+    "source": "Decadence built upon the backs of pious fools.",
+    "contexts": [
+      "table=EndgameMaps; column=FlavourText"
+    ]
+  },
+  {
+    "source": "Doryani,  the Prodigium",
+    "contexts": [
+      "table=Music; column=Name"
+    ]
+  },
+  {
+    "source": "Dreary ruins born of imposed suffering.",
+    "contexts": [
+      "table=EndgameMaps; column=FlavourText"
+    ]
+  },
+  {
+    "source": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
+    "contexts": [
+      "file=Data/StatDescriptions/stat_descriptions.csd"
+    ]
+  },
+  {
+    "source": "Eviscerate Additional Strikes",
+    "contexts": [
+      "table=KeywordPopups; column=Term"
+    ]
+  },
+  {
+    "source": "Fire a skyward shot that whips up a fiery Vortex where it lands, dealing [Fire] damage over time and [Hinder|Hindering] enemies standing in it. Arrows, thrown [Spear|Spears] and [Crossbow] bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied [Projectile|Projectiles]. Vortices last for a duration, or until they have copied a number of [Projectile|Projectiles]. Copied [Projectile|Projectiles] can be copied by other Vortices. [Return|Returning] [Projectile|Projectiles] cannot be copied.",
+    "contexts": [
+      "table=ActiveSkills; column=Description"
+    ]
+  },
+  {
+    "source": "Fire a skyward shot that whips up a Tornado where it lands, dealing [Physical] damage over time and [Hinder|Hindering] enemies standing in it. Arrows, thrown [Spear|Spears] and [Crossbow] bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied [Projectile|Projectiles]. Copied [Projectile|Projectiles] cannot be copied again, even by further Tornados. [Return|Returning] [Projectile|Projectiles] cannot be copied.",
+    "contexts": [
+      "table=ActiveSkills; column=Description"
+    ]
+  },
+  {
+    "source": "Garden Colonnade Straight",
+    "contexts": [
+      "table=MtxTypes; column=Name"
+    ]
+  },
+  {
+    "source": "Garden Hedge Straight",
+    "contexts": [
+      "table=MtxTypes; column=Name"
+    ]
+  },
+  {
+    "source": "Greetings, Dreamer. We have gone to great effort to see you reborn. <continue>Ailith speaks highly of you.",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ]
+  },
+  {
+    "source": "Heh. It's remarkable that we're still alive, you know... <continue>Ah, we're just strong buggers, eh? And now, at least we've some hope of rebuilding. ",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ]
+  },
+  {
+    "source": "Hmm. I've an idea. I know I've got something around here that'd fit that nicely...",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ]
+  },
+  {
+    "source": "How can you know someone truly is a Ngakuramakoi?",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ]
+  },
+  {
+    "source": "Huh... hadn't considered that.",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ]
+  },
+  {
+    "source": "I am out of Soldiers, my Lord!",
+    "contexts": [
+      "table=ClientStrings; column=Text"
+    ]
+  },
+  {
+    "source": "I hope you didn't need to speak with <i>{him.} He's dead.",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ]
+  },
+  {
+    "source": "I'm glad they have a reason to carry on, if nothing else. <continue>If not for their quest, who knows how much harder Dannig might have taken the loss of Kingsmarch?",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ]
+  },
+  {
+    "source": "Ice Bite duration from [Rarity|Unique] target@{0}s",
+    "contexts": [
+      "file=Data/StatDescriptions/skill_stat_descriptions.csd"
+    ]
+  },
+  {
+    "source": "Open all [ConquerorsSupplyChest|Supply Chests]",
+    "contexts": [
+      "table=EndgameMapObjectives; column=ObjectiveText"
+    ]
+  },
+  {
+    "source": "Perhaps it would be easier to show you than tell you.",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ]
+  },
+  {
+    "source": "Prepare yourself to bait an attack and take advantage. The next time a nearby enemy would [Hit] you, [EngulfedInDarkness|Engulf] them and all nearby enemies in Darkness, and teleport behind them in [Stealth], leaving a [Shade] in your position to take the [Hit] instead and retaliate. Avoiding damage in this way causes you to accumulate [HeavyStunPlayer|Heavy Stun] buildup, and none of this Skill's other effects will occur if the [Hit] [HeavyStunPlayer|Heavy Stuns] you.",
+    "contexts": [
+      "table=ActiveSkills; column=Description"
+    ]
+  },
+  {
+    "source": "Protecting Castle",
+    "contexts": [
+      "table=ClientStrings; column=Text"
+    ]
+  },
+  {
+    "source": "Raise your [Crossbow] to [Block] all incoming [Block|Blockable] hits. While your [Crossbow] is raised [Block|Blocked] [Hit|Hits] build up [HeavyStunPlayer|Heavy Stun] on you. Releasing shortly after you [Block] a [Hit] creates a kinetic blast, dealing [Physical] damage to enemies in front of you. Deals more damage based on your [HeavyStunPlayer|Heavy Stun Buildup].",
+    "contexts": [
+      "table=ActiveSkills; column=Description"
+    ]
+  },
+  {
+    "source": "Raise your [Crossbow] to [Block] incoming [Hit|Hits] from the front. Fires a kinetic blast if lowered after [Block|Blocking] a [Hit].",
+    "contexts": [
+      "table=ActiveSkills; column=ShortDescription"
+    ]
+  },
+  {
+    "source": "Return to Entrance",
+    "contexts": [
+      "table=ClientStrings2; column=Text"
+    ]
+  },
+  {
+    "source": "Running Map",
+    "contexts": [
+      "table=ClientStrings; column=Text"
+    ]
+  },
+  {
+    "source": "Shadow oozes from the cracks of gilded glory.",
+    "contexts": [
+      "table=EndgameMaps; column=FlavourText"
+    ]
+  },
+  {
+    "source": "She was undead.",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ]
+  },
+  {
+    "source": "Siege Weapon",
+    "contexts": [
+      "table=ClientStrings; column=Text"
+    ]
+  },
+  {
+    "source": "Skies as black as the wrathful water below.",
+    "contexts": [
+      "table=EndgameMaps; column=FlavourText"
+    ]
+  },
+  {
+    "source": "So it's as simple as walking through those trees, and suddenly I'm in the Wildwood?",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ]
+  },
+  {
+    "source": "Some [Sword] Skills can be held down to enter a [Channelling|Channelled] Ready Stance after the Skill ends. Many [Sword] Skills have more powerful effects if used while in Ready Stance. Skills may also be able to place you in Blood or Sand Stance, from which specific Skills gain additional benefits. These stances otherwise function identically to, and count as, Ready Stance. \r\n\r\nA Skill which could benefit from Blood or Sand Stance will only benefit from a single stance unless [DualWield|Dual Wielding]. If multiple stances could be chosen when not [DualWield|Dual Wielding], [WeaponSets|Weapon Set] 1 will prioritise Blood, and [WeaponSets|Weapon Set] 2 will prioritise Sand.\r\n\r\nUsing a Skill normally breaks you out of Ready Stance, but [Warcry|Warcries] and [Mark|Marks] maintain Ready Stance when used.\r\n\r\nReady Stance can be [Channelling|Channelled] indefinitely, but you move more slowly while doing so.",
+    "contexts": [
+      "table=KeywordPopups; column=Definition"
+    ]
+  },
+  {
+    "source": "Sprawling infrastructure of waste and water.",
+    "contexts": [
+      "table=EndgameMaps; column=FlavourText"
+    ]
+  },
+  {
+    "source": "Supplies are used to run Missions and upgrade The Last Bastion.",
+    "contexts": [
+      "table=KeywordPopups; column=Definition"
+    ]
+  },
+  {
+    "source": "Supply Chest",
+    "contexts": [
+      "table=KeywordPopups; column=Term"
+    ]
+  },
+  {
+    "source": "Supply Chests grant you [ConquerorsSupplies|Supplies].",
+    "contexts": [
+      "table=KeywordPopups; column=Definition"
+    ]
+  },
+  {
+    "source": "Supports any Skill that [Hit|Hits], causing it to [ManaLeech|Leech Mana] based on [ElementalDamage|Elemental] damage instead of [Physical] damage.",
+    "contexts": [
+      "table=GemEffects; column=SupportText"
+    ]
+  },
+  {
+    "source": "Supports any Skill that [Hit|Hits], causing it to deal more [ElementalDamage|Elemental damage] but be unable to inflict [ElementalAilments|Elemental Ailments].",
+    "contexts": [
+      "table=GemEffects; column=SupportText"
+    ]
+  },
+  {
+    "source": "The Cyclops of Trarthus became the star\r\nof the Oriath Arena, but he was merely\r\nbiding his time, waiting for his chance...",
+    "contexts": [
+      "table=FlavourText; column=Text"
+    ]
+  },
+  {
+    "source": "They don't talk very much about their homeland, and well... I'm definitely <i>{not} allowed to sail there.",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ]
+  },
+  {
+    "source": "They march to their death, urged ever onward.",
+    "contexts": [
+      "table=EndgameMaps; column=FlavourText"
+    ]
+  },
+  {
+    "source": "This Gem has added Support Gem Sockets. Reshaping it will reduce its Socket count to 2.",
+    "contexts": [
+      "table=ClientStrings; column=Text"
+    ]
+  },
+  {
+    "source": "Travelling to Castle",
+    "contexts": [
+      "table=ClientStrings; column=Text"
+    ]
+  },
+  {
+    "source": "Travelling to Map",
+    "contexts": [
+      "table=ClientStrings; column=Text"
+    ]
+  },
+  {
+    "source": "What would you rather discuss? The weather? <continue>Me, I think freeing some kind of trickster god from their eternal prison <i>{at least} warrants a chat.",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ]
+  },
+  {
+    "source": "While active, [Fire|Fire] [Spell|Spells] you or your [Meta] [Minion|Minions] use will also manifest a Spirit of Solerai for a short time. These invulnerable Spirits seek out enemies and cast your Spiritfire Spell.",
+    "contexts": [
+      "table=ActiveSkills; column=Description"
+    ]
+  },
+  {
+    "source": "While active, [Fire|Fire] [Spell|Spells] you or your [Meta] [Minion|Minions] use will also summon Raging Spirits, which are short-lived flaming skulls that rush at nearby enemies and rapidly [Attack|Attack] them, ignoring commands. Enemies will not directly engage these [Minion|Minions], and can pass through them.",
+    "contexts": [
+      "table=ActiveSkills; column=Description"
+    ]
+  },
+  {
+    "source": "While active, manifest a Spirit of Ngamahu when you or your [Meta] [Minion|Minions] [Hit] enemies with [AncestralBoost|Ancestrally Boosted] [Fire] [Spell|Spells]. Spirits of Ngamahu seek out enemies and cast your Ancestral Flame spell.",
+    "contexts": [
+      "table=ActiveSkills; column=Description"
+    ]
+  },
+  {
+    "source": "Whisper a malediction that condemns all who hear it to a shared fate. [Chaos] damage dealt to one linked target causes every other linked targets to [LifeLoss|Lose Life] equal to a portion the [Chaos] damage dealt. Also [Empowered|Empowers] subsequent [Attack|Attacks] you use or [Trigger] to deal extra [Chaos] damage. Does not break [Stealth].",
+    "contexts": [
+      "table=ActiveSkills; column=Description"
+    ]
+  },
+  {
+    "source": "You and Farrow have done yourselves proud. <continue>You did as you set out to do, and reforged the Triskelion Flame.",
+    "contexts": [
+      "table=NPCTalkDialogueTextAudio; column=Text"
+    ]
+  },
+  {
+    "source": "You are taking [Fire] damage over time while standing in the Beam.",
+    "contexts": [
+      "table=BuffDefinitions; column=Description"
+    ]
+  },
+  {
+    "source": "You must capture the siege weapon in the Bandit Caravan to start this battle",
+    "contexts": [
+      "table=ClientStrings; column=Text"
+    ]
+  },
+  {
+    "source": "You sought revenge on your degenerate sire, but even that was taken from you. And every day, you become more like <i>{him...}",
+    "contexts": [
+      "table=NPCTextAudio; column=Text"
+    ]
+  }
+]
